@@ -69,4 +69,4 @@ Now that Tmux is successfully installed, feel free to browse some of its documen
 ---
 #Notes:
 
-**I would add a note here about additional resources: A link to the Tmux Homepage and Documentation at the very least.**
+**I would add a note here about additional resources: A link to the Tmux Homepage and Documentation at the very least. <sr>**
