@@ -4,6 +4,5 @@ This is the place where we can post blog posts for review and add comments and a
 
 ## Draft Posts
 
-Tmux Series
-
-[Part 1](https://github.com/PiVersify/blog_posts/wiki/2016-03-20_tmux_series_1.md)
+### Tmux Series
+- [Part 1](https://github.com/PiVersify/blog_posts/wiki/2016-03-20_tmux_series_1.md)
