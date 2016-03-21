@@ -16,3 +16,4 @@
   - Why you don't usually need MySQL or PostgreSQL 
   - Why plain files might be better
   - Why SQLite might be better
+- Securing the RPi with [letsencrypt](letsencrypt.org)
