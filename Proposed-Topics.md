@@ -1,5 +1,6 @@
 # Proposed Topics
 
+## New ideas
 - cron jobs
 - system monitoring
  - What the heck is a *load*?
@@ -17,3 +18,10 @@
   - Why plain files might be better
   - Why SQLite might be better
 - Securing the RPi with [letsencrypt](letsencrypt.org)
+
+## Ongoing
+- Tmux
+  - ~~Installing from source~~
+  - Basic usage and customization
+  - automating tmux
+  - sharing sessions
