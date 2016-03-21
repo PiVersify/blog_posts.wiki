@@ -8,3 +8,11 @@
    - why use one over the other?
  - checking for network load
  - checking for IO load
+- Setting the RPi as a dropbox replacement with...
+  - OwnCloud
+  - Btsync
+- Configuring the RPi as a NAS device
+- Storing data on the RPi
+  - Why you don't usually need MySQL or PostgreSQL 
+  - Why plain files might be better
+  - Why SQLite might be better
