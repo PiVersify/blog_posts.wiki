@@ -18,6 +18,7 @@
   - Why plain files might be better
   - Why SQLite might be better
 - Securing the RPi with [letsencrypt](letsencrypt.org)
+- 64 bit and the RPi 3
 
 ## Ongoing
 - Tmux
